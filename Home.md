@@ -3,8 +3,8 @@ Welcome to the pandas_search wiki!
 ## How to use
 `import pandas_search`
 
-`ps = pandas_search(df)`  
-`dfs = ps.search(key_word, search_area, target_area)`  
+`ps = PandasSearch(df)`  
+`dfs = ps.search(word, search_area, target_area)`  
 `info = ps.search(key_word, search_area, target_area, full_info=True)`  
 
 * key_word: 探索する単語（正規表現も可能）
